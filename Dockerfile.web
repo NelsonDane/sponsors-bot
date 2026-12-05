@@ -1,4 +1,4 @@
-FROM python:3.12
+FROM python:3.12@sha256:cdc9be880719e3c7b313f29e76c1ace1732d0c3631bea462a113f8bd210302ab
 
 WORKDIR /app
 
